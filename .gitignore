@@ -4,3 +4,6 @@ pertemuan10.html
 HANDOFF.md
 parquet/
 .spark-tmp/
+sample/
+__pycache__/
+.pytest_cache/
