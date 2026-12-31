@@ -1,19 +1,19 @@
 tes,format,percobaan,detik
-baca semua kolom,CSV,1,43.828
-baca semua kolom,CSV,2,43.454
-baca semua kolom,CSV,3,45.03
-baca semua kolom,Parquet,1,7.044
-baca semua kolom,Parquet,2,4.777
-baca semua kolom,Parquet,3,4.169
-filter satu game,CSV,1,31.259
-filter satu game,CSV,2,27.761
-filter satu game,CSV,3,27.587
-filter satu game,Parquet,1,1.405
-filter satu game,Parquet,2,0.571
-filter satu game,Parquet,3,0.274
-groupBy bahasa,CSV,1,30.838
-groupBy bahasa,CSV,2,30.899
-groupBy bahasa,CSV,3,30.919
-groupBy bahasa,Parquet,1,1.34
-groupBy bahasa,Parquet,2,0.655
-groupBy bahasa,Parquet,3,0.616
+baca semua kolom,CSV,1,44.655
+baca semua kolom,CSV,2,43.441
+baca semua kolom,CSV,3,43.136
+baca semua kolom,Parquet,1,4.947
+baca semua kolom,Parquet,2,3.235
+baca semua kolom,Parquet,3,3.006
+filter satu game,CSV,1,30.136
+filter satu game,CSV,2,28.064
+filter satu game,CSV,3,28.232
+filter satu game,Parquet,1,0.488
+filter satu game,Parquet,2,0.214
+filter satu game,Parquet,3,0.234
+groupBy bahasa,CSV,1,30.197
+groupBy bahasa,CSV,2,30.451
+groupBy bahasa,CSV,3,31.821
+groupBy bahasa,Parquet,1,1.036
+groupBy bahasa,Parquet,2,0.492
+groupBy bahasa,Parquet,3,0.446
