@@ -1,6 +1,6 @@
 """Buat sampel kecil dari steam_reviews.csv untuk uji cepat.
 
-    python make_sample.py
+    python src/make_sample.py
     STEAM_CSV=sample/steam_reviews_sample.csv STEAM_PARQUET=sample/parquet jupyter lab
 
 Sampel diambil berdasarkan hash review_id, sehingga hasilnya selalu sama dan

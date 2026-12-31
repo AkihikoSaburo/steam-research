@@ -1,7 +1,7 @@
 """Jalankan Spark di laptop ini supaya bisa dipakai teman lewat IP (Spark Connect).
 
-    .venv/bin/python spark_server.py
-    .venv/bin/python spark_server.py --memory 8g --port 15002
+    .venv/bin/python src/spark_server.py
+    .venv/bin/python src/spark_server.py --memory 8g --port 15002
 
 Hentikan dengan Ctrl+C. Cara menyambung dicetak saat server dijalankan.
 
@@ -20,7 +20,7 @@ from pathlib import Path
 
 import pyspark
 
-PROJECT_DIR = Path(__file__).resolve().parent
+PROJECT_DIR = Path(__file__).resolve().parent.parent
 TEMP_DIR = PROJECT_DIR / ".spark-tmp"
 TOKEN_FILE = TEMP_DIR / "connect-token"
 

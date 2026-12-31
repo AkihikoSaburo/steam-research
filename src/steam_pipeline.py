@@ -18,7 +18,7 @@ from pyspark.sql.types import (
     StructType,
 )
 
-PROJECT_DIR = Path(__file__).resolve().parent
+PROJECT_DIR = Path(__file__).resolve().parent.parent
 
 # Kolom pertama CSV adalah indeks tanpa nama. Kolom jumlah dibaca sebagai long
 # karena sebagian nilainya melebihi integer dan akan menjadi null tanpa peringatan.
